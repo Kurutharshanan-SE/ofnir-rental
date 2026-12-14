@@ -92,10 +92,10 @@ window.CATALOGUE = {
         "assets/matheera/photo-2.jpg?v=2",
         "assets/matheera/photo-3.jpg?v=2",
         "assets/matheera/photo-4.jpg?v=2",
-        "assets/matheera/photo-5.jpg?v=2",
-        "assets/matheera/photo-6.jpg?v=2",
-        "assets/matheera/photo-7.jpg?v=2",
-        "assets/matheera/photo-8.jpg?v=2"
+        "assets/matheera/photo-5.jpg?v=3",
+        "assets/matheera/photo-6.jpg?v=3",
+        "assets/matheera/photo-7.jpg?v=3",
+        "assets/matheera/photo-8.jpg?v=3"
       ],
       facilities:[
         "Garden lounge",
