@@ -105,7 +105,6 @@ window.CATALOGUE = {
         "On-site parking",
         "Rooftop Relaxation Area",
       ],
-      
       rooms:[
         {
           name:"Matheera Delux",
