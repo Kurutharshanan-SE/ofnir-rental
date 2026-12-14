@@ -97,7 +97,6 @@ window.CATALOGUE = {
         "assets/matheera/photo-7.jpg?v=3",
         "assets/matheera/photo-8.jpg?v=3"
       ],
-      
       facilities:[
         "Garden lounge",
         "Complimentary Wi-Fi",
